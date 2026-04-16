@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MAD_LAB_2</string>
+    <string name="desc_person_with_camera">Person with camera</string>
+    <string name="btn_sample">Sample Button</string>
+    <string name="welcome_text">Welcome!</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
